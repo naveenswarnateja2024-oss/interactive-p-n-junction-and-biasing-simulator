@@ -1,0 +1,7 @@
+{
+  "name": "Interactive p-n Junction & Biasing Simulator",
+  "description": "A comprehensive physics education tool for visualizing p-n junction behavior, depletion layers, and V-I characteristics with real-time simulations and an AI tutor.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
